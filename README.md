@@ -82,19 +82,32 @@ Raw Excel data → Python cleaning → MySQL → RFM scoring in Python → Power
 ## Project Structure
 
 ```
+ecommerce-customer-segmentation-rfm/
 ├── Code/
-│   ├── Data_Exploration.py   # Initial checks on the raw data
-│   ├── Data_Cleaning.py      # Cleans the 2010-2011 sheet
-│   ├── DataBase.py           # Loads cleaned data into MySQL
-│   ├── RFM_Scoring.py        # RFM metrics, scores and segments
-│   └── file1.py              # Converts Excel files to CSV
-├── Dashboard/                # Power BI file (.pbix)
-├── Data/                     # Raw, cleaned and scored data
-├── MySQL/project.sql         # Validation queries
-├── Report/                   # Dashboard report (PDF)
-├── images/                   # Images used in this README
-├── Screenshots/              # Power BI Desktop screenshots
-└── .env.example              # Database settings template
+│   ├── Data_Cleaning.py
+│   ├── Data_Exploration.py
+│   ├── DataBase.py
+│   ├── file1.py
+│   └── RFM_Scoring.py
+├── Dashboard/
+│   └── Customer_Segmentation.pbix
+├── Data/
+│   ├── cleaned_retail.csv
+│   ├── cleaned_retail.xlsx
+│   ├── online_retail_Project_Year 2009-2010.csv
+│   ├── online_retail_Project_Year 2010-2011.csv
+│   ├── online_retail_Project.xlsx
+│   ├── rfm_scored.csv
+│   └── rfm_scored.xlsx
+├── MySQL/
+│   └── project.sql
+├── Screenshots/
+├── .env.example
+├── .gitignore
+├── Customer_Segmentation.pdf
+├── README.md
+├── rfm_scored.csv
+└── rfm_scored.xlsx
 ```
 
 ## How to Run
