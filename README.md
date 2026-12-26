@@ -6,8 +6,6 @@ Customer Segmentation Overview
 
 <img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/f040a3f5-6387-41ec-98d4-ba93b73371b3" />
 
-![Customer Segmentation Overview](images/overview.png)
-
 ## Project Report
 
 [📄 View the report (PDF)](Customer_Segmentation.pdf)
@@ -63,25 +61,17 @@ Raw Excel data → Python cleaning → MySQL → RFM scoring in Python → Power
 
 <img width="1600" height="899" alt="Dashboard(Segment_Analysis)" src="https://github.com/user-attachments/assets/e1886d0f-7697-4761-bb9a-1872b8ba0e32" />
 
-![Segment Analysis](images/segment_analysis.png)
-
 ### Revenue Trends
 
 <img width="1600" height="899" alt="Dashboard(Revenue_Trends)" src="https://github.com/user-attachments/assets/403e6ae5-f9ed-40e3-b654-45d7437c2564" />
-
-![Revenue Trends](images/revenue_trends.png)
 
 ### Customers
 
 <img width="1600" height="899" alt="Dashboard(Customers)" src="https://github.com/user-attachments/assets/ef621d14-4f30-44b6-aa33-d21c32ad58da" />
 
-![Customers](images/customers.png)
-
 ### Customer Detail (drill-through)
 
 <img width="1600" height="899" alt="Dashboard(Customer_Detail)" src="https://github.com/user-attachments/assets/cb6ff3b3-f7b4-4561-86df-5981dbc85345" />
-
-![Customer Detail](images/customer_detail.png)
 
 ## Tech Stack
 
@@ -146,7 +136,7 @@ Online retail transactions in two yearly sheets (2009-2010 and 2010-2011). The a
 - Segments rely on the total score, so different buying patterns can fall in the same group.
 
 ## Author
-Bhavya Katika
-CSE(Data Science) Student
-MITS, Madanapalle
+
+**Bhavya Katika**  
+CSE (Data Science) Student, MITS, Madanapalle  
 GitHub: [@bhavya2515](https://github.com/bhavya2515)
