@@ -2,7 +2,7 @@
 
 An end-to-end analytics project that segments the customers of an online retailer by **Recency, Frequency and Monetary value**, using **Python, MySQL and Power BI**.
 
-Customer Segmentation Overview
+### Customer Segmentation Overview
 
 <img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/f040a3f5-6387-41ec-98d4-ba93b73371b3" />
 
