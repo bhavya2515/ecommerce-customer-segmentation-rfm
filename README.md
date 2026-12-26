@@ -10,7 +10,7 @@ Customer Segmentation Overview
 
 ## Project Report
 
-[PASTE REPORT PDF HERE]
+[📄 View the report (PDF)](Customer_Segmentation.pdf)
 
 ## Objective
 
